@@ -8,7 +8,7 @@ tags:
   - History
   - Music
 featured: false
-hidden: false
+hidden: true
 ---
 
 <script>

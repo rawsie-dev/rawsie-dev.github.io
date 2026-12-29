@@ -8,7 +8,7 @@ tags:
   - History
   - Music
 featured: true
-hidden: false
+hidden: true
 ---
 
 # Song writing
